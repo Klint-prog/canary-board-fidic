@@ -1,0 +1,56 @@
+# Variáveis de ambiente (o template .env.example permanece versionado)
+.env
+.env.*
+!.env.example
+
+# Sistema operacional
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editores e IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# Node.js / pnpm (o Paperclip roda Node dentro do container)
+node_modules/
+.pnpm-store/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.yarn/
+
+# Logs
+logs/
+*.log
+
+# Saídas de build e cobertura
+dist/
+build/
+out/
+.next/
+coverage/
+*.tsbuildinfo
+
+# Overrides locais do Compose (podem conter segredos)
+docker-compose.override.yml
+docker-compose.override.yaml
+paperclip.override.yml
+
+# Dados locais e caches
+tmp/
+temp/
+.cache/
+*.pid
