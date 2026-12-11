@@ -141,7 +141,7 @@ No painel do Paperclip:
 canary-board-fidic/
 ├── paperclip.yml      # Docker Compose com todos os serviços
 ├── .env.example       # Variáveis de ambiente (template)
-├── .gitignore
+├── .gitignore         # Segredos, lixo de SO/editor, dependências, logs e build
 └── README.md
 ```
 
